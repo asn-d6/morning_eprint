@@ -1,0 +1,6 @@
+# Briefings and state (user-specific)
+seen_papers.txt
+briefings/*
+
+# Claude Code local settings
+.claude/settings.local.json
